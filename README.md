@@ -2,7 +2,8 @@
 <h1 align="center">Agent Studio</h1>
 <p align="center">A Windows app that runs a team of Claude Code agents on your projects.<br>
 You describe the task. The team plans, builds, tests and reviews it, and asks you when it matters.</p>
-<p align="center"><a href="https://github.com/edesiniotis/agent-studio-app/releases/latest"><strong>Download for Windows</strong></a> · <a href="docs/guide.md">User guide</a></p>
+<p align="center"><a href="https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe"><img src="images/download.svg" alt="Download for Windows" height="52"></a></p>
+<p align="center"><a href="docs/guide.md">User guide</a> · <a href="https://github.com/edesiniotis/agent-studio-app/releases">What's new</a></p>
 
 ![Studio: a box to describe a task, and below it the tasks that need you](images/studio.png)
 
@@ -32,7 +33,7 @@ You need:
 
 Then:
 
-1. Open the [latest release](https://github.com/edesiniotis/agent-studio-app/releases/latest) and download `AgentStudioSetup-….exe`.
+1. [Download the installer](https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe) (about 120 MB).
 2. Run it. The installer isn't signed, so Windows may show a warning: choose **More info → Run anyway**. If Smart App Control is on, it may block the installer.
 3. Start Agent Studio and choose the Claude account to use.
 
