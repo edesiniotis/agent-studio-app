@@ -12,6 +12,8 @@ Open a project to see its recent work, its files and its settings, where you cho
 
 ## Tasks
 
+![Studio: a box to describe a task, and below it the tasks that need you](../images/studio.png)
+
 In **Studio**, describe what you want done, as you would to a colleague. You can drop files onto the box, paste a screenshot, or type `@` to mention a project file.
 
 Under the box you can choose:
