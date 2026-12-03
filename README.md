@@ -2,8 +2,7 @@
 <h1 align="center">Agent Studio</h1>
 <p align="center">A Windows app that runs a team of Claude Code agents on your projects.<br>
 You describe the task. The team plans, builds, tests and reviews it, and asks you when it matters.</p>
-<p align="center"><a href="https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe"><img src="images/download-button.svg" alt="Download for Windows" height="38"></a></p>
-<p align="center"><a href="docs/guide.md">User guide</a> · <a href="https://github.com/edesiniotis/agent-studio-app/releases">What's new</a></p>
+<p align="center"><a href="docs/guide.md">User guide</a></p>
 
 ![Studio: a box to describe a task, and below it the tasks that need you](images/studio.png)
 
@@ -23,21 +22,13 @@ You describe the task. The team plans, builds, tests and reviews it, and asks yo
 
 <sub>The screenshots show sample data.</sub>
 
-## Install
-
-You need:
+## What it needs
 
 - Windows 10 or 11 (64-bit)
 - [Claude Code](https://docs.claude.com/en/docs/claude-code), and a Claude subscription or an Anthropic API account
 - [Git for Windows](https://git-scm.com/download/win) (optional), for branches and diffs
 
-Then:
-
-1. [Download the installer](https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe) (about 120 MB).
-2. Run it. The installer isn't signed, so Windows may show a warning: choose **More info → Run anyway**. If Smart App Control is on, it may block the installer.
-3. Start Agent Studio and choose the Claude account to use.
-
-The app tells you when there is a new version. Nothing downloads until you say so.
+Agent Studio isn't available to download at the moment.
 
 ## Start your first task
 
@@ -54,4 +45,4 @@ The [user guide](docs/guide.md) covers the rest.
 
 ## Questions and problems
 
-[Open an issue](https://github.com/edesiniotis/agent-studio-app/issues). This repository has the downloads and documentation; the source code isn't public.
+[Open an issue](https://github.com/edesiniotis/agent-studio-app/issues). This repository has the documentation; the source code isn't public.

@@ -70,7 +70,7 @@ Agents run on your own Claude account. With a subscription, work counts towards 
 
 ## Updates and your data
 
-The app checks this repository for new versions and shows an **Update** button when there is one. You can turn the check off in **File → Settings → Updates**.
+When a new version is available, the app shows an **Update** button. You can turn the check off in **File → Settings → Updates**.
 
 Your data is in `%LOCALAPPDATA%\Agent Studio`. Updating or uninstalling doesn't delete it. To remove everything, delete that folder after uninstalling.
 
