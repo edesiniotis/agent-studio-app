@@ -2,7 +2,7 @@
 <h1 align="center">Agent Studio</h1>
 <p align="center">A Windows app that runs a team of Claude Code agents on your projects.<br>
 You describe the task. The team plans, builds, tests and reviews it, and asks you when it matters.</p>
-<p align="center"><a href="https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe"><img src="images/download.svg" alt="Download for Windows" height="38"></a></p>
+<p align="center"><a href="https://github.com/edesiniotis/agent-studio-app/releases/latest/download/AgentStudioSetup.exe"><img src="images/download-button.svg" alt="Download for Windows" height="38"></a></p>
 <p align="center"><a href="docs/guide.md">User guide</a> · <a href="https://github.com/edesiniotis/agent-studio-app/releases">What's new</a></p>
 
 ![Studio: a box to describe a task, and below it the tasks that need you](images/studio.png)
