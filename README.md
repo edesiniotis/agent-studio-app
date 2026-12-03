@@ -4,8 +4,8 @@
 You describe the task. The team plans, builds, tests and reviews it, and asks you when it matters.</p>
 <p align="center"><a href="docs/guide.md">User guide</a></p>
 
-<p align="center"><img src="images/demo.webp" alt="Video: a task is typed in, the plan is approved, and the agents build, test and review a search box"></p>
-<p align="center"><sub>A sample task with simulated agents, so it goes much faster than a real one. Click it to see it larger.</sub></p>
+<p align="center"><img src="images/team-and-task.webp" alt="Video: Claude designs a new team, then a task is given to that team, which plans, builds and checks it"></p>
+<p align="center"><sub>Claude designs a team, and the team gets its first task. The agents are simulated, so it goes much faster than in real use. Click it to see it larger.</sub></p>
 
 ## What it does
 
