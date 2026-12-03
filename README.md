@@ -4,8 +4,8 @@
 You describe the task. The team plans, builds, tests and reviews it, and asks you when it matters.</p>
 <p align="center"><a href="docs/guide.md">User guide</a></p>
 
-<p align="center"><a href="video/agent-studio.mp4"><img src="images/demo.webp" alt="Video: a task is typed in, the plan is approved, and the agents build, test and review a search box"></a></p>
-<p align="center"><sub>A sample task with simulated agents, so it goes much faster than a real one. <a href="video/agent-studio.mp4">Open the video</a> to pause or enlarge it.</sub></p>
+<p align="center"><img src="images/demo.webp" alt="Video: a task is typed in, the plan is approved, and the agents build, test and review a search box"></p>
+<p align="center"><sub>A sample task with simulated agents, so it goes much faster than a real one. Click it to see it larger.</sub></p>
 
 ## What it does
 
